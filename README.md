@@ -201,6 +201,3 @@ Fonts (SIL Open Font License 1.1, license files in `Assets/Fonts/`):
 
 3D models and animations: I did not use any external models, textures or animations. Everything (robot, buildings, carts, packages, trees and so on) is made from Unity's basic shapes with simple color materials. The robot animations were made in Unity. The particle effects use the default particle material from URP.
 
-## Tutorial
-
-I did not use a tutorial for this project.
